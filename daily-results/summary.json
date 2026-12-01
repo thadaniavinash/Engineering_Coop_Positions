@@ -1,24 +1,39 @@
 {
-  "checked_on": "2026-11-29",
+  "checked_on": "2026-12-01",
   "counts": {
     "Verified match": 0,
-    "Needs confirmation": 54,
-    "Excluded": 17,
+    "Needs confirmation": 62,
+    "Excluded": 21,
     "Closed": 0
   },
   "changes": [
     {
-      "key": "interninsider.me:https://interninsider.me/internships/fields/electrical-engineering/canada/term/summer-2027",
+      "key": "jobs.nutrien.com:https://jobs.nutrien.com/North-America/job/Co-op,-Mechanical-Engineering-Student-Opportunities/33916-en_US",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "careers.synopsys.com:https://careers.synopsys.com/job/mississauga/summer-2027-electronics-engineering-internship-16-month-co-op/44408/103833808160",
       "change": "Changed",
       "status": "Needs confirmation"
     },
     {
-      "key": "interninsider.me:https://interninsider.me/internships/roles/civil-engineering/ontario/term/summer-2027",
+      "key": "interninsider.me:https://interninsider.me/internships/fields/chemical-engineering/ontario/term/winter-2027",
+      "change": "Newly found",
+      "status": "Excluded"
+    },
+    {
+      "key": "interninsider.me:https://interninsider.me/internships/fields/aerospace-engineering/ontario/term/winter-2027",
+      "change": "Changed",
+      "status": "Excluded"
+    },
+    {
+      "key": "cesaroni.net:https://cesaroni.net/aerospace-internship-16-months-summer-2027",
       "change": "Changed",
       "status": "Needs confirmation"
     },
     {
-      "key": "macleanengineering.com:https://macleanengineering.com/job/manufacturing-engineering-co-op-3",
+      "key": "interninsider.me:https://interninsider.me/internships/fields/aerospace-engineering/ontario/term/summer-2027",
       "change": "Changed",
       "status": "Needs confirmation"
     },
@@ -28,38 +43,8 @@
       "status": "Needs confirmation"
     },
     {
-      "key": "ca.linkedin.com:https://ca.linkedin.com/jobs/view/corporate-reliability-engineering-co-op-student-winter-2027-12-month-term-at-irving-consumer-products-4462056920",
-      "change": "Changed",
-      "status": "Excluded"
-    },
-    {
-      "key": "ca.linkedin.com:https://ca.linkedin.com/jobs/view/electronic-reliability-engineer-co-op-winter-2027-at-ciena-4483813654",
-      "change": "Changed",
-      "status": "Excluded"
-    },
-    {
-      "key": "interninsider.me:https://interninsider.me/internships/skills/robotics/in/ontario/term/winter-2027",
+      "key": "grabjobs.co:https://grabjobs.co/canada/job/internship/others/process-engineering-intern-wet-process-summer-2027-164608125",
       "change": "Newly found",
-      "status": "Excluded"
-    },
-    {
-      "key": "jobs.arup.com:https://jobs.arup.com/jobs/bridges-civil-structures-engineering-intern-may-2027-may-2028-36198",
-      "change": "Changed",
-      "status": "Needs confirmation"
-    },
-    {
-      "key": "ca.linkedin.com:https://ca.linkedin.com/jobs/view/bridges-civil-structures-engineering-intern-may-2027-may-2028-at-arup-4490527664",
-      "change": "Changed",
-      "status": "Needs confirmation"
-    },
-    {
-      "key": "www.internships.com:https://www.internships.com/browse/civil-engineering",
-      "change": "Newly found",
-      "status": "Needs confirmation"
-    },
-    {
-      "key": "ttmtech.wd5.myworkdayjobs.com:https://ttmtech.wd5.myworkdayjobs.com/en-US/jobs/job/Operations-Engineering-Intern---Summer-2027_R18931",
-      "change": "Changed",
       "status": "Needs confirmation"
     },
     {
@@ -68,13 +53,23 @@
       "status": "Needs confirmation"
     },
     {
-      "key": "jobs.autodesk.com:https://jobs.autodesk.com/careers/job/1443153772173-software-development-internship-summer-2027--amer-canada-ontario-toronto-university-ave?domain=autodesk.com",
+      "key": "interninsider.me:https://interninsider.me/internships/fields/biomedical-engineering/term/summer-2027",
       "change": "Changed",
-      "status": "Excluded"
+      "status": "Needs confirmation"
     },
     {
-      "key": "ca.linkedin.com:https://ca.linkedin.com/jobs/view/content-design-intern-summer-2027-at-lyft-4471807596",
-      "change": "Newly found",
+      "key": "www.internships.com:https://www.internships.com/browse/biomedical-engineering",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "ca.linkedin.com:https://ca.linkedin.com/jobs/view/student-robotic-process-automation-developer-at-general-dynamics-land-systems\u2013canada-4470964235",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "interninsider.me:https://interninsider.me/blog/robotics-internships",
+      "change": "Changed",
       "status": "Needs confirmation"
     },
     {
@@ -88,17 +83,37 @@
       "status": "Needs confirmation"
     },
     {
-      "key": "careers.celestica.com:https://careers.celestica.com/job/Toronto-Student-Intern,-Processes-and-Applications,-Programmer-ON/1446546133",
+      "key": "careers.celestica.com:https://careers.celestica.com/job/Toronto-Student-Intern,-Supply-Chain-Management-ON/1459786533",
       "change": "Changed",
       "status": "Needs confirmation"
     },
     {
-      "key": "careers.celestica.com:https://careers.celestica.com/job/Toronto-Student-Intern,-Supply-Chain-Management-ON/1459786533",
+      "key": "careers.celestica.com:https://careers.celestica.com/job/Toronto-Student-Intern,-Analytics-Centre-of-Excellence-ON/1456506333",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "careers.rtx.com:https://careers.rtx.com/global/en/job/01889914/Project-Engineering-Intern-Summer-2027-Onsite",
       "change": "Newly found",
       "status": "Needs confirmation"
     },
     {
-      "key": "interninsider.me:https://interninsider.me/internships/fields/chemical-engineering/ontario/term/summer-2027",
+      "key": "canada.aecom.jobs:https://canada.aecom.jobs/mississauga-on/engineering-intern-airport-projects/69169361F4434697BA06B11FF676506E/job",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "canada.aecom.jobs:https://canada.aecom.jobs/sudbury-on/engineering-intern/5B93E27E33FE4BE5A6B5A2AB809C9F8C/job",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "canada.aecom.jobs:https://canada.aecom.jobs/markham-on/architectural-engineering-intern/CF5EFE8E89154AA4A94EAFABE84FEFBE/job",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "careers.stryker.com:https://careers.stryker.com/engineering-co-op/job/35588B2A90F961E3D0B742DD62435CB2",
       "change": "Changed",
       "status": "Needs confirmation"
     },
@@ -108,92 +123,82 @@
       "status": "Needs confirmation"
     },
     {
-      "key": "careers.synopsys.com:https://careers.synopsys.com/job/mississauga/summer-2027-electronics-engineering-internship-16-month-co-op/44408/103833808160",
+      "key": "careers.apotex.com:https://careers.apotex.com/go/APOcampus/2367417",
       "change": "Changed",
       "status": "Needs confirmation"
     },
     {
-      "key": "interninsider.me:https://interninsider.me/internships/pliteq/engineering-intern-91ec0dfe-aec8-48af-9be2-2d0fb5391b7a",
+      "key": "interninsider.me:https://interninsider.me/internships/fields/chemical-engineering/north-york-ontario/term/winter-2027",
+      "change": "Newly found",
+      "status": "Excluded"
+    },
+    {
+      "key": "ca.linkedin.com:https://ca.linkedin.com/jobs/view/pepsico-canada-it-analytics-automation-winter-2027-co-op-at-pepsico-4459235170",
+      "change": "Changed",
+      "status": "Excluded"
+    },
+    {
+      "key": "careers.gevernova.com:https://careers.gevernova.com/pcs-application-engineering-co-op-intern-summer-2027/job/R5050417",
       "change": "Changed",
       "status": "Needs confirmation"
     },
     {
-      "key": "jobs.insightpartners.com:https://jobs.insightpartners.com/companies/litmus-automation/jobs/99574327-industrial-engineering-intern-summer-2027",
-      "change": "Changed",
-      "status": "Needs confirmation"
-    },
-    {
-      "key": "jobs.ashbyhq.com:https://jobs.ashbyhq.com/litmus/429f682a-10b4-456a-8d66-8c5c13c6425e",
+      "key": "ca.prosple.com:https://ca.prosple.com/graduate-employers/ge-vernova/jobs-internships/pcs-application-engineering-co-opintern-summer-2027-1",
       "change": "Newly found",
       "status": "Needs confirmation"
     },
     {
-      "key": "connections.villanova.edu:https://connections.villanova.edu/jobs/safran-electrical-power-engineering-co-op-spring-2027",
-      "change": "Changed",
-      "status": "Needs confirmation"
-    },
-    {
-      "key": "www.collinsaerospace.com:https://www.collinsaerospace.com/careers",
-      "change": "Changed",
-      "status": "Needs confirmation"
-    },
-    {
-      "key": "www.internships.com:https://www.internships.com/posting/certification-engineering-co-op-summer-fall-2027-collins-aerospace-1089972660",
+      "key": "www.goodinternship.com:https://www.goodinternship.com/companies/ge-vernova",
       "change": "Newly found",
       "status": "Needs confirmation"
     },
     {
-      "key": "careers.bwxt.com:https://careers.bwxt.com/job/Erwin-Intern-Engineering-(Summer-2027)-TN/1425939400",
+      "key": "role.com:https://role.com/jobs/ge-vernova-nuclear-engineering-co-opintern-spring-2027-45885829",
       "change": "Changed",
       "status": "Needs confirmation"
     },
     {
-      "key": "jobright.ai:https://jobright.ai/jobs/info/6a95b345c8763a3a87ffb83a",
-      "change": "Changed",
-      "status": "Needs confirmation"
-    },
-    {
-      "key": "careers.bwxt.com:https://careers.bwxt.com/go/Recent-Grad-and-Student-Jobs/3930400",
-      "change": "Changed",
-      "status": "Needs confirmation"
-    },
-    {
-      "key": "www.linkedin.com:https://www.linkedin.com/jobs/view/spring-2027-co-op-univ-co-op-technical-co-op-electrical-mechanical-engineer-at-framatome-north-america-4465378493",
-      "change": "Changed",
-      "status": "Needs confirmation"
-    },
-    {
-      "key": "talentegg.ca:https://talentegg.ca/career-guides",
+      "key": "ca.prosple.com:https://ca.prosple.com/graduate-employers/ge-vernova/jobs-internships/ge-vernova-gsi-engineering-intern-summer-2027",
       "change": "Newly found",
       "status": "Needs confirmation"
     },
     {
-      "key": "talentegg.ca:https://talentegg.ca/career-guides/engineering",
-      "change": "Changed",
-      "status": "Needs confirmation"
-    },
-    {
-      "key": "hitachi.wd1.myworkdayjobs.com:https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Electro-Mechanical-Engineering-Intern--Fall-2026--16-months-_R0139829",
-      "change": "Changed",
-      "status": "Needs confirmation"
-    },
-    {
-      "key": "jobs.smartrecruiters.com:https://jobs.smartrecruiters.com/O-I/744000151472169-quality-leadership-development-program-co-op-project-engineer-fall-2027",
+      "key": "interninsider.me:https://interninsider.me/internships/clearesult/engineering-co-op-9465436a-a252-40b2-accf-ab289085693c",
       "change": "Newly found",
       "status": "Needs confirmation"
     },
     {
-      "key": "job-boards.greenhouse.io:https://job-boards.greenhouse.io/spacex/jobs/8616338002",
+      "key": "interninsider.me:https://interninsider.me/internships/manulife/software-engineering-co-op-90094d70-0867-4be1-b44a-141335effbe8",
+      "change": "Changed",
+      "status": "Excluded"
+    },
+    {
+      "key": "interninsider.me:https://interninsider.me/internships/kinectrics/electrical-engineering-co-op-student-1b260f83-af4c-4fda-b1ec-94e0319fb23e",
       "change": "Changed",
       "status": "Needs confirmation"
     },
     {
-      "key": "job-boards.greenhouse.io:https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720273006",
+      "key": "jobs.lever.co:https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52",
+      "change": "Changed",
+      "status": "Excluded"
+    },
+    {
+      "key": "jobs.lever.co:https://jobs.lever.co/cura/e9f5ba12-2a08-44a8-82c8-2e961d4ab824",
       "change": "Changed",
       "status": "Needs confirmation"
     },
     {
-      "key": "job-boards.greenhouse.io:https://job-boards.greenhouse.io/spacex/jobs/8621763002",
+      "key": "jobs.lever.co:https://jobs.lever.co/kepler/5514238a-8301-49f1-8116-26d38ea0900c/apply",
+      "change": "Newly found",
+      "status": "Excluded"
+    },
+    {
+      "key": "jobs.lever.co:https://jobs.lever.co/ceso/8aa0d12b-b375-4120-b15c-ab160d19ce20",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "jobs.lever.co:https://jobs.lever.co/ceso/c2f098bc-61ab-49c4-a83c-03cd4bbc691f",
       "change": "Changed",
       "status": "Needs confirmation"
     }
