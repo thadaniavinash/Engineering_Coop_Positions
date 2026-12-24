@@ -1,10 +1,271 @@
 {
-  "checked_on": "2026-12-23",
+  "checked_on": "2026-12-24",
   "counts": {
     "Verified match": 0,
-    "Needs confirmation": 0,
-    "Excluded": 0,
+    "Needs confirmation": 70,
+    "Excluded": 11,
     "Closed": 0
   },
-  "changes": []
+  "changes": [
+    {
+      "key": "admitline.ca:https://admitline.ca/majors/mechatronics-robotics/ontario",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.glencore.com:https://www.glencore.com/en/careers/jobs/09O+-+00260826",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "interninsider.me:https://interninsider.me/internships/fields/chemical-engineering/ontario/term/summer-2027",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "jobs.rbc.com:https://jobs.rbc.com/ca/en/job/RBCAA0088R0000195827EXTERNALENCA/2027-Summer-Student-Opportunities-Technology-Operations-Process-Engineering-Analyst-12-Months",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "ca.linkedin.com:https://ca.linkedin.com/jobs/view/co-op-intern-design-engineering-aerospace-may-2027-16-months-at-schaeffler-4500487018",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "jobs.accaglobal.com:https://jobs.accaglobal.com/job/14310854/co-op-intern-quality-assurance-aerospace-may-2027-16-months",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.simplyhired.ca:https://www.simplyhired.ca/job/MvxEc-ZNhX4GEWStQCM4F2qnq1mBU_M94Z0WM8DwFpf0tb1V_VViTQ",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "search-careers.gm.com:https://search-careers.gm.com/en/jobs/jr-202625229/2027-summer-co-op-environmental-engineering-co-op-oshawa-assembly-plant-mfg",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "search-careers.gm.com:https://search-careers.gm.com/en/jobs/jr-202625232/2027-summer-co-op-environmental-engineering-non-manufacturing-operations-oshawa",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "ca.linkedin.com:https://ca.linkedin.com/jobs/view/2027-summer-co-op-environmental-engineering-\u2013-strategic-environmental-solutions-at-general-motors-4498380025",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "admitline.ca:https://admitline.ca/majors/biomedical-engineering/co-op",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "nuclearjobscanada.ca:https://nuclearjobscanada.ca/jobs/co-op-student",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "interninsider.me:https://interninsider.me/internships/skills/robotics/in/ontario/term/winter-2027",
+      "change": "Changed",
+      "status": "Excluded"
+    },
+    {
+      "key": "www.litespace.io:https://www.litespace.io/internships/companies/kepler-communications/2027/mechanical-analysis-may-months",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "starport.im:https://starport.im/jobs/kepler-communications/mechanical-analysis-intern-may-2027-12-months--5e0ef66e-59c3-48ba-9315-52f5c50fcd05",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.refolk.ai:https://www.refolk.ai/jobs/kepler-communications/mechanical-analysis-intern-may-2027-12-months-7fc2ec6",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "jobs.arup.com:https://jobs.arup.com/jobs/electrical-engineering-intern-may-2026-may-2027-31340",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "careers.hitachi.com:https://careers.hitachi.com/electrical-component-engineering-intern-summer-2027-16months/job/R0145359",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "interninsider.me:https://interninsider.me/internships/fields/electrical-engineering/ontario/term/summer-2027",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "jobs.arup.com:https://jobs.arup.com/jobs/bridges-civil-structures-engineering-intern-may-2027-may-2028-37461",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "ca.linkedin.com:https://ca.linkedin.com/jobs/view/bridges-civil-structures-engineering-intern-may-2027-may-2028-at-arup-4491756756",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.careerjet.ca:https://www.careerjet.ca/structural-engineering-intern-jobs/Ontario",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.internships.com:https://www.internships.com/browse/biomedical-engineering",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "careers.ibm.com:https://careers.ibm.com/en_US/careers/JobDetail/AI-Automation-Data-Scientist-Intern-May-2027-4-months/149509",
+      "change": "Newly found",
+      "status": "Excluded"
+    },
+    {
+      "key": "careers.ibm.com:https://careers.ibm.com/en_US/careers/JobDetail/Data-Services-Developer-Intern-May-2027-8-Months/148465",
+      "change": "Changed",
+      "status": "Excluded"
+    },
+    {
+      "key": "brucepower.wd3.myworkdayjobs.com:https://brucepower.wd3.myworkdayjobs.com/en-US/BrucePower/job/Engineering-Development-Student--4-or-8-month-_10014344",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "careers.rtx.com:https://careers.rtx.com/global/en/job/01872651/Systems-Engineering-Co-op-Summer-Fall-2027-Onsite",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "careers.rtx.com:https://careers.rtx.com/global/en/job/01879706/Industrial-Engineering-Co-Op-Spring-Summer-2027",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "careers.rtx.com:https://careers.rtx.com/global/en/job/01893757/Advanced-Technology-AISS-Engineering-Intern-Summer-2027-Onsite",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "careers.rtx.com:https://careers.rtx.com/global/en/job/01874254/Advanced-Manufacturing-Engineering-Co-Op-Spring-Summer-2027",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "careers.honeywell.com:https://careers.honeywell.com/en/sites/Honeywell/jobs?keyword=internship&mode=location",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "careers.honeywell.com:https://careers.honeywell.com/en/sites/Honeywell/jobs?lastSelectedFacet=WORKPLACE_TYPES",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "canada.aecom.jobs:https://canada.aecom.jobs/burnaby-bc/civiltransportation-engineering-internco-op/29E88D41D9DA4C099D5CABB516B7FC4D/job",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "placetohire.com:https://placetohire.com/jobs/description/ellisdon-ignited-student-rotation-program-summer-months/57716479",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.engineeringcareers.ca:https://www.engineeringcareers.ca/job/2098209/engineering-student",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "ca.linkedin.com:https://ca.linkedin.com/jobs/view/engineering-student-at-ghd-4486540583",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.jobverse.io:https://www.jobverse.io/jobs/38951844/engineering-student-at-ghd-remote",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.osintern.com:https://www.osintern.com/jobs/3926e1f3-1b85-4dc4-86d4-9f55d823019a",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.coopconnected.ca:https://www.coopconnected.ca/jobs/rocket-lab-electrical-engineering-intern-summer-2027-toronto",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.coopconnected.ca:https://www.coopconnected.ca/jobs/rocket-lab-quality-engineering-intern-spring-2027-toronto",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "jobs.rbc.com:https://jobs.rbc.com/ca/en/job/RBCAA0088R0000194816EXTERNALENCA/2027-Summer-Student-Opportunities-Technology-Operations-Quality-Engineering-Automation-4-8-Months",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "prosple.com:https://prosple.com/graduate-employers/exxonmobil/jobs-internships/process-engineer-student-nanticoke-january-2027",
+      "change": "Changed",
+      "status": "Excluded"
+    },
+    {
+      "key": "interninsider.me:https://interninsider.me/internships/fields/computer-engineering/ontario/term/summer-2027",
+      "change": "Changed",
+      "status": "Excluded"
+    },
+    {
+      "key": "interninsider.me:https://interninsider.me/internships/roles/software-engineering/canada/term/summer-2027",
+      "change": "Changed",
+      "status": "Excluded"
+    },
+    {
+      "key": "interninsider.me:https://interninsider.me/internships/ipex-by-aliaxis/project-engineering-co-op-student-ae2d0f87-d6f5-4e1a-86b4-534b3eeb22ba",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "hitachi.wd1.myworkdayjobs.com:https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/ITV-Automation-Specialist-Intern--Winter-2027--12months-_R0147187",
+      "change": "Changed",
+      "status": "Excluded"
+    },
+    {
+      "key": "hitachi.wd1.myworkdayjobs.com:https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Product-HSE-Compliance-Engineering-Intern--Summer-2027--16months-_R0145360",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "jobs.lever.co:https://jobs.lever.co/evr/98e05320-fbd2-4f2b-831a-f24df17486db",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "jobs.lever.co:https://jobs.lever.co/evr/d67574c7-5d34-4d4b-83ae-3ef92fb77806",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "jobs.lever.co:https://jobs.lever.co/shieldai/87d982f2-8b2b-4c73-9a19-71e461c7b724",
+      "change": "Changed",
+      "status": "Excluded"
+    },
+    {
+      "key": "jobs.lever.co:https://jobs.lever.co/ceso/8aa0d12b-b375-4120-b15c-ab160d19ce20",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "jobs.lever.co:https://jobs.lever.co/evr/c8c717c4-3cf9-40cc-a700-d022b3925714",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    }
+  ]
 }
