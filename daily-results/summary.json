@@ -1,50 +1,15 @@
 {
-  "checked_on": "2026-12-25",
+  "checked_on": "2026-12-26",
   "counts": {
     "Verified match": 0,
-    "Needs confirmation": 61,
-    "Excluded": 15,
+    "Needs confirmation": 132,
+    "Excluded": 30,
     "Closed": 0
   },
   "changes": [
     {
-      "key": "ca.linkedin.com:https://ca.linkedin.com/jobs/view/mechanical-engineering-co-op-student-summer-2027-12-16-months-at-stantec-4499454149",
-      "change": "Changed",
-      "status": "Needs confirmation"
-    },
-    {
-      "key": "employmenthero.com:https://employmenthero.com/en-ca/jobs/position/cb-mechanical-engineering-co-op-student-summer-2027-12-16-months-4yf5z",
+      "key": "www.engineeringcareers.ca:https://www.engineeringcareers.ca/job/2107917/electrical-engineering-co-op-summer-2027-16-months-",
       "change": "Newly found",
-      "status": "Needs confirmation"
-    },
-    {
-      "key": "jobs.arup.com:https://jobs.arup.com/jobs/bridges-civil-structures-engineering-intern-may-2027-may-2028-37461",
-      "change": "Changed",
-      "status": "Needs confirmation"
-    },
-    {
-      "key": "ca.linkedin.com:https://ca.linkedin.com/jobs/view/bridges-civil-structures-engineering-intern-may-2027-may-2028-at-arup-4491756756",
-      "change": "Changed",
-      "status": "Needs confirmation"
-    },
-    {
-      "key": "www.engineeringcareers.ca:https://www.engineeringcareers.ca/job/2102815/bridges-and-civil-structures-engineering-intern-may-2027-may-2028-",
-      "change": "Newly found",
-      "status": "Needs confirmation"
-    },
-    {
-      "key": "www.linkedin.com:https://www.linkedin.com/jobs/view/structural-engineering-intern-ontario-ca-at-imeg-4481625748",
-      "change": "Newly found",
-      "status": "Needs confirmation"
-    },
-    {
-      "key": "interninsider.me:https://interninsider.me/internships/roles/chemical-engineering/ontario/term/summer-2027",
-      "change": "Changed",
-      "status": "Needs confirmation"
-    },
-    {
-      "key": "careers.celestica.com:https://careers.celestica.com/job/Toronto-Student-Intern,-Supply-Chain-Management-ON/1459786533",
-      "change": "Changed",
       "status": "Needs confirmation"
     },
     {
@@ -58,57 +23,122 @@
       "status": "Needs confirmation"
     },
     {
-      "key": "brucepower.wd3.myworkdayjobs.com:https://brucepower.wd3.myworkdayjobs.com/en-US/BrucePower/job/Engineering-Development-Student--4-or-8-month-_10014344",
+      "key": "admitline.ca:https://admitline.ca/majors/biomedical-engineering/co-op",
       "change": "Changed",
       "status": "Needs confirmation"
     },
     {
-      "key": "careers.rtx.com:https://careers.rtx.com/global/en/job/01872651/Systems-Engineering-Co-op-Summer-Fall-2027-Onsite",
+      "key": "ca.linkedin.com:https://ca.linkedin.com/jobs/view/co-op-robotics-integration-development-may-aug-2027-at-rockwell-automation-4501069560",
       "change": "Changed",
       "status": "Needs confirmation"
     },
     {
-      "key": "careers.rtx.com:https://careers.rtx.com/global/en/job/01879706/Industrial-Engineering-Co-Op-Spring-Summer-2027",
+      "key": "conestogac.on.ca:https://conestogac.on.ca/employers/robotics-and-industrial-automation-optional-co-op",
       "change": "Changed",
       "status": "Needs confirmation"
     },
     {
-      "key": "careers.rtx.com:https://careers.rtx.com/global/en/job/01874254/Advanced-Manufacturing-Engineering-Co-Op-Spring-Summer-2027",
+      "key": "www.gd.com:https://www.gd.com/careers/co-op-winter-2027-systems-integration-verification-and-validation-8-12-months-ottawa-on-ca-ref1393a-gdms-opportunity",
+      "change": "Changed",
+      "status": "Excluded"
+    },
+    {
+      "key": "www.careerjet.ca:https://www.careerjet.ca/structural-engineering-intern-jobs/Ontario",
       "change": "Changed",
       "status": "Needs confirmation"
     },
     {
-      "key": "careers.honeywell.com:https://careers.honeywell.com/en/sites/Honeywell/jobs?keyword=internship&mode=location",
-      "change": "Changed",
-      "status": "Needs confirmation"
-    },
-    {
-      "key": "canada.aecom.jobs:https://canada.aecom.jobs/burnaby-bc/civiltransportation-engineering-internco-op/29E88D41D9DA4C099D5CABB516B7FC4D/job",
-      "change": "Changed",
-      "status": "Needs confirmation"
-    },
-    {
-      "key": "www.glassdoor.com:https://www.glassdoor.com/job-listing/co-op-intern-design-engineering-aerospace-may-2027-16-months-schaeffler-JV_IC1146737_KO0,60_KE61,71.htm?jl=1010350353438",
-      "change": "Changed",
-      "status": "Needs confirmation"
-    },
-    {
-      "key": "www.workopolis.com:https://www.workopolis.com/jobsearch/viewjob/tOta6Ph_aYjb34ibLwX0rLuGuh2A5hdN0rjJHDJmlmW5lJLjJcXWgk5LaN3FiSjW",
+      "key": "ca.linkedin.com:https://ca.linkedin.com/jobs/view/mechanical-analysis-intern-may-2027-12-months-at-kepler-communications-inc-4503539687",
       "change": "Newly found",
       "status": "Needs confirmation"
     },
     {
-      "key": "igotaninternship.com:https://igotaninternship.com/internships/schaeffler-technologies-ag-and-co-kg/co-op-intern-design-engineering-aerospace-may-2027-16-months-50708f6c28",
+      "key": "www.internships.com:https://www.internships.com/browse/biomedical-engineering",
       "change": "Changed",
       "status": "Needs confirmation"
     },
     {
-      "key": "interninsider.me:https://interninsider.me/internships/schaeffler/co-op-intern-design-engineering-aerospace-13def21b-a81a-4ba2-98ad-bf1b2a0f34e0",
+      "key": "www.nukeworker.com:https://www.nukeworker.com/job/job/summer-2027-engineering-intern-ginna/514008",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.nextgenenergyjobs.com:https://www.nextgenenergyjobs.com/company/constellation/jobs/summer-2027-engineering-intern-ginna",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.ziprecruiter.com:https://www.ziprecruiter.com/c/constellation-energy/Job/Summer-2027-Nuclear-Technician-Internship-Ontario,-NY-(ASSOCIATES-DEGREE-ONLY)/-in-Ontario,NY?jid=2265f6ec408a7b63",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.osintern.com:https://www.osintern.com/jobs/1e174df8-0fcb-4e6a-b8cf-69222b6fffc0",
+      "change": "Newly found",
+      "status": "Excluded"
+    },
+    {
+      "key": "careers.celestica.com:https://careers.celestica.com/go/Students-and-Interns/8944801",
       "change": "Changed",
       "status": "Needs confirmation"
     },
     {
-      "key": "johnsonelectric.wd3.myworkdayjobs.com:https://johnsonelectric.wd3.myworkdayjobs.com/en-US/Career_JE/job/PLC-Co-Op-Student---Winter-2027_R00031419",
+      "key": "careers.celestica.com:https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-AI-Development-ON/1460691233",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "careers.celestica.com:https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-Data-Analytics-ON/1460684533",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "careers.celestica.com:https://careers.celestica.com/job/Newmarket-Student-Intern,-Process-and-Manufacturing-Engineer-ON/1456226233",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "ca.prosple.com:https://ca.prosple.com/graduate-employers/geotab-canada/jobs-internships/vehicle-systems-engineering-intern-winterjanuary-2027-4-8-months-1",
+      "change": "Newly found",
+      "status": "Excluded"
+    },
+    {
+      "key": "www.engineeringcareers.ca:https://www.engineeringcareers.ca/job/2095788/hydropower-and-dams-engineering-intern-winter-2027",
+      "change": "Newly found",
+      "status": "Excluded"
+    },
+    {
+      "key": "rocketlabcorp.com:https://rocketlabcorp.com/careers/positions/electrical-engineering-intern-summer-2027-toronto-can-7990043003",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.coopconnected.ca:https://www.coopconnected.ca/jobs/rocket-lab-electrical-engineering-intern-summer-2027-toronto",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.coopconnected.ca:https://www.coopconnected.ca/jobs/rocket-lab-quality-engineering-intern-spring-2027-toronto",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "ca.linkedin.com:https://ca.linkedin.com/jobs/view/engineering-student-internship-avionics-spring-2027-at-canada-rocket-company-4499861400",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.workopolis.com:https://www.workopolis.com/jobsearch/viewjob/6wnWMVWbhtHh-qQ0WTj4-COZwuAXuSte8m159o2aeXdCvJip_U49tgMZ9yCiIZoB",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "careers.honda.com:https://careers.honda.com/us/en/job/13667/Engineering-Co-op-Intern-Fall-2027",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.workopolis.com:https://www.workopolis.com/jobsearch/viewjob/M07Jm8KrCsaEQRAZSIAuAg1GObx-ASmUnyjLEh0mbNimzifUKSI7X-ywrtC-jy2m",
       "change": "Newly found",
       "status": "Excluded"
     },
@@ -118,94 +148,174 @@
       "status": "Needs confirmation"
     },
     {
-      "key": "stantec.jobs:https://stantec.jobs/locations/ontario/campaigns/internship-co-op-student/jobs",
+      "key": "ca.linkedin.com:https://ca.linkedin.com/jobs/view/it-operations-co-op-student-at-stackteck-systems-ltd-4371410270?pageNum=0&position=19",
       "change": "Changed",
       "status": "Needs confirmation"
     },
     {
-      "key": "search-careers.gm.com:https://search-careers.gm.com/en/jobs/jr-202625229/2027-summer-co-op-environmental-engineering-co-op-oshawa-assembly-plant-mfg",
+      "key": "www.eluta.ca:https://www.eluta.ca/spl/automation-co-op-student-b308285c328141b7b05d2a3c72221f49",
       "change": "Changed",
       "status": "Needs confirmation"
     },
     {
-      "key": "interninsider.me:https://interninsider.me/internships/pliteq/manufacturing-engineering-intern-594979d2-dc1d-4501-81cf-20c67f725c3e",
+      "key": "www.linkedin.com:https://www.linkedin.com/jobs/view/industrial-engineering-intern-summer-2027-at-litmus-4489488999",
       "change": "Newly found",
       "status": "Needs confirmation"
     },
     {
-      "key": "role.com:https://role.com/jobs/manufacturing-engineering-intern-68064320",
+      "key": "www.workopolis.com:https://www.workopolis.com/jobsearch/viewjob/I6R711osWufuuTw-WU5LI254t63Dgwc8Ip2nXBUMlRbQEXBw6DVFcO7KC_QZfwm0",
       "change": "Newly found",
       "status": "Needs confirmation"
     },
     {
-      "key": "careers.l3harris.com:https://careers.l3harris.com/en/search-jobs/2027/4832/1/1",
-      "change": "Changed",
-      "status": "Needs confirmation"
-    },
-    {
-      "key": "avcentral.ca:https://avcentral.ca/aviation-jobs/manufacturing-engineering-intern-service-co-op",
-      "change": "Newly found",
-      "status": "Needs confirmation"
-    },
-    {
-      "key": "www.workopolis.com:https://www.workopolis.com/jobsearch/viewjob/Y-tJ8FaqeyxqI4qnoaaGQ4jw9vfS-88ArEUSi7lYePYtqfYkw99Sy2_eLu8OL99c",
-      "change": "Changed",
-      "status": "Needs confirmation"
-    },
-    {
-      "key": "www.zestamigo.com:https://www.zestamigo.com/jobs/engineering-student-systems-design-winter-2027-at-mda-space-3c1e1e20-b744-4d40-95fb-5c2014b05f31",
-      "change": "Changed",
-      "status": "Excluded"
-    },
-    {
-      "key": "jobfindr.ca:https://jobfindr.ca/job/engineering-student-mechanical-winter-2027-4-12-months",
+      "key": "ca.linkedin.com:https://ca.linkedin.com/jobs/view/civil-engineering-co-op-student-winter-2027-at-atkinsr\u00e9alis-4477849213?pageNum=0&position=50",
       "change": "Newly found",
       "status": "Excluded"
     },
     {
-      "key": "ca.linkedin.com:https://ca.linkedin.com/jobs/view/engineering-student-software-winter-2027-12-16-months-at-mda-space-4473398401?pageNum=0&position=2",
+      "key": "slihrms.wd3.myworkdayjobs.com:https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/Project-Controls-Student---Winter-2027_R-166902",
+      "change": "Changed",
+      "status": "Excluded"
+    },
+    {
+      "key": "www.coopconnected.ca:https://www.coopconnected.ca/jobs/stantec-mechanical-engineering-co-op-student-summer-2027-12-16-toronto",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.jobillico.com:https://www.jobillico.com/en/job-offer/bdo-canadafDsqKt/co-op-or-intern-technical-consulting-data-engineering-devops-engineering-full-stack-development-may-2027/17798331",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "jobs.dayforcehcm.com:https://jobs.dayforcehcm.com/en-US/mcwconsultants/CANDIDATEPORTAL/jobs/2275",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.engineeringcareers.ca:https://www.engineeringcareers.ca/job/2098439/electrical-engineering-student-may-2027-",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "m.eluta.ca:https://m.eluta.ca/spl/mechanical-engineering-student-january-2027-a50ec6882f588ee6a0a00cc43ad51aca?imo=12",
       "change": "Newly found",
       "status": "Excluded"
     },
     {
-      "key": "jobs.spacecapital.com:https://jobs.spacecapital.com/companies/mda/jobs/97311759-engineering-student-systems-design-winter-2027",
-      "change": "Changed",
-      "status": "Excluded"
-    },
-    {
-      "key": "www.collinsaerospace.com:https://www.collinsaerospace.com/careers",
+      "key": "www.smithgroup.com:https://www.smithgroup.com/become-an-intern",
       "change": "Changed",
       "status": "Needs confirmation"
     },
     {
-      "key": "interninsider.me:https://interninsider.me/internships/fields/chemical-engineering/ontario/term/winter-2027",
-      "change": "Changed",
-      "status": "Excluded"
-    },
-    {
-      "key": "interninsider.me:https://interninsider.me/internships/fields/computer-engineering/ontario/term/summer-2027",
-      "change": "Changed",
-      "status": "Excluded"
-    },
-    {
-      "key": "interninsider.me:https://interninsider.me/internships/ipex-by-aliaxis/project-engineering-co-op-student-ae2d0f87-d6f5-4e1a-86b4-534b3eeb22ba",
-      "change": "Changed",
-      "status": "Needs confirmation"
-    },
-    {
-      "key": "hitachi.wd1.myworkdayjobs.com:https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Product-HSE-Compliance-Engineering-Intern--Summer-2027--16months-_R0145360",
-      "change": "Changed",
-      "status": "Needs confirmation"
-    },
-    {
-      "key": "job-boards.greenhouse.io:https://job-boards.greenhouse.io/opensesame/jobs/8418272",
+      "key": "jobs.smartrecruiters.com:https://jobs.smartrecruiters.com/BoschGroup/744000165785707-quality-engineering-co-op-2027",
       "change": "Newly found",
-      "status": "Excluded"
+      "status": "Needs confirmation"
     },
     {
-      "key": "job-boards.greenhouse.io:https://job-boards.greenhouse.io/rocketlab/jobs/7990043003",
+      "key": "careers.se.com:https://careers.se.com/jobs/140830",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "internshipdaily.com:https://internshipdaily.com/company/abb-31907",
       "change": "Changed",
       "status": "Needs confirmation"
+    },
+    {
+      "key": "careers.tranetechnologies.com:https://careers.tranetechnologies.com/global/en/studentandgraduates",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "careerdesign.dartmouth.edu:https://careerdesign.dartmouth.edu/jobs/trane-technologies-2027-energy-engineering-intern-markham-on",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.workopolis.com:https://www.workopolis.com/jobsearch/viewjob/1fmYm1lRZcveI02_GgBLwNAdr15QShRXko56hNpOJwjHJ4wxI4dPCavkbHq16GJn",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.eluta.ca:https://www.eluta.ca/spl/manufacturing-engineering-co-op-66cc148dcb71896c44261ba235b81385",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.workopolis.com:https://www.workopolis.com/jobsearch/viewjob/NegyI8B8Ee5wuyyDlVDI2GslY2QeZd69XzsfANwYtfNz-jUREMgrfGt7eNiffReF",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.nextgenenergyjobs.com:https://www.nextgenenergyjobs.com/company/ontario-power-generation/jobs/summer-2027-co-op-engineering-atikokan",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "careers.skyworksinc.com:https://careers.skyworksinc.com/job/Test-Engineering-Co-op/78394-en_US",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "ca.linkedin.com:https://ca.linkedin.com/jobs/view/rfic-co-op-jan-dec-2027-at-skyworks-solutions-inc-4470202998?pageNum=0&position=11",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.workopolis.com:https://www.workopolis.com/jobsearch/viewjob/i1vKUyjyeDUj2CPEMlOd6aUw3uCW3fJfXfzh3kSBPZwOiqRHgzhMpc7FAijgTTHG",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.simplyhired.ca:https://www.simplyhired.ca/job/tMw6bMpAVYpK7e1vgyIGihxxeOiU3KuFQBuc_JLAxyY_9PgGwylEHQ",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "careers.skyworksinc.com:https://careers.skyworksinc.com/job/RFIC-Design-12-month-Co-op-(May-&apos;27-April-&apos;28)/78401-en_US",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "ca.linkedin.com:https://ca.linkedin.com/jobs/view/civil-engineering-student-co-op-junior-project-coordinator-may-2027-at-technopref-industries-inc-4466570892",
+      "change": "Changed",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "ca.linkedin.com:https://ca.linkedin.com/jobs/view/student-co-op-junior-project-coordinator-january-2027-at-technopref-industries-inc-4461328953?pageNum=0&position=23",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "energynews.pro:https://energynews.pro/jobs/college-co-op-student-area-distribution-engineering-technician-4-months-winter-hydro-one-16603",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.linkedin.com:https://www.linkedin.com/jobs/view/pcs-application-engineering-co-op-intern-summer-2027-at-ge-vernova-4503318083",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.wayup.com:https://www.wayup.com/i-Civil-Engineering-j-GE-Vernova-Power-Conversion-Storage-Engineering-Intern-Co-Op-Summer-2027-GE-Vernova-335528253806058",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "publicjobs.ca:https://publicjobs.ca/jobs/ontario-power-generation-inc/summer-2027-co-op-engineering-durham-region-bowmanville-on-ca-l1c-3z8",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "www.nextgenenergyjobs.com:https://www.nextgenenergyjobs.com/company/ontario-power-generation/jobs/summer-2027-co-op-engineering-durham-region",
+      "change": "Newly found",
+      "status": "Needs confirmation"
+    },
+    {
+      "key": "interninsider.me:https://interninsider.me/internships/manulife/software-engineering-co-op-90094d70-0867-4be1-b44a-141335effbe8",
+      "change": "Changed",
+      "status": "Excluded"
     }
   ]
 }
