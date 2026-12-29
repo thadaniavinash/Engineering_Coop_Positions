@@ -1,10 +1,10 @@
 {
   "planned_queries": 65,
   "attempted_queries": 65,
-  "successful_queries": 39,
-  "access_gaps": 29,
+  "successful_queries": 47,
+  "access_gaps": 21,
   "partial_coverage": true,
-  "unique_hits": 221,
-  "candidate_leads": 74,
-  "elapsed_seconds": 227
+  "unique_hits": 234,
+  "candidate_leads": 83,
+  "elapsed_seconds": 204
 }
