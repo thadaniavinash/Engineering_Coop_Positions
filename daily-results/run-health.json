@@ -4,7 +4,7 @@
   "successful_queries": 42,
   "access_gaps": 26,
   "partial_coverage": true,
-  "unique_hits": 230,
-  "candidate_leads": 87,
-  "elapsed_seconds": 188
+  "unique_hits": 227,
+  "candidate_leads": 90,
+  "elapsed_seconds": 191
 }
